@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitchell Allen</title>
+  <meta name="description" content="Mitchell Allen: software, data, and languages.">
+  <link rel="icon" href="assets/images/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main>
+
+  <!-- ============ PROFILE CARD ============ -->
+  <aside class="sidebar" data-sidebar>
+    <div class="sidebar-info">
+      <figure class="avatar-box">
+        <img src="assets/images/avatar.jpg" alt="Mitchell Allen" width="80">
+      </figure>
+      <div class="info-content">
+        <h1 class="name" title="Mitchell Allen">Mitchell Allen</h1>
+        <!-- TODO(linkedin): current headline / job title -->
+        <p class="title">Software Engineer</p>
+      </div>
+      <button class="info-more-btn" data-sidebar-btn aria-expanded="false">
+        <span>Contact</span>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="sidebar-info-more">
+      <div class="separator"></div>
+      <ul class="contacts-list">
+        <li class="contact-item">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-title">Email</p>
+            <!-- TODO: public email address -->
+            <a href="mailto:you@example.com" class="contact-link">you@example.com</a>
+          </div>
+        </li>
+        <li class="contact-item">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-title">Location</p>
+            <!-- TODO(linkedin): location -->
+            <address>City, State</address>
+          </div>
+        </li>
+      </ul>
+      <div class="separator"></div>
+      <ul class="social-list">
+        <li>
+          <a href="https://github.com/Sittch" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+        </li>
+        <li>
+          <!-- TODO(linkedin): your LinkedIn profile URL -->
+          <a href="https://www.linkedin.com/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ============ CONTENT ============ -->
+  <div class="main-content">
+
+    <!-- ABOUT -->
+    <article class="about active" data-page="about">
+      <header><h2 class="h2 article-title">About Me</h2></header>
+      <section class="about-text">
+        <!-- TODO(linkedin): replace with your LinkedIn "About" section -->
+        <p>
+          I'm a software engineer with a background in computer science and a soft spot for
+          languages. I like building things where code meets people: data pipelines and analytics,
+          tools that help learners read in a new language, and the occasional OpenGL scene.
+        </p>
+        <p>
+          My graduate coursework covered deep learning, data mining, cloud data systems and
+          computer graphics, and a lot of my side projects come back to Latin, Russian and
+          other languages I'm studying.
+        </p>
+      </section>
+
+      <section class="service">
+        <h3 class="h3 service-title">What I'm doing</h3>
+        <ul class="service-list">
+          <li class="service-item">
+            <div class="service-icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">Software &amp; Data</h4>
+              <p class="service-item-text">Building web apps, analytics and data tooling end to end.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 3-3 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">Language Tech</h4>
+              <p class="service-item-text">NLP and study tools for Latin, Russian and other target languages.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- RESUME -->
+    <article class="resume" data-page="resume">
+      <header><h2 class="h2 article-title">Resume</h2></header>
+
+      <!-- TODO(linkedin): fill in Experience from LinkedIn -->
+      <section class="timeline">
+        <div class="title-wrapper">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+          </div>
+          <h3 class="h3">Experience</h3>
+        </div>
+        <ol class="timeline-list">
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Job Title · Company</h4>
+            <span>20XX — Present</span>
+            <p class="timeline-text">One or two lines on what you did and the impact it had.</p>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Job Title · Company</h4>
+            <span>20XX — 20XX</span>
+            <p class="timeline-text">One or two lines on what you did and the impact it had.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="timeline">
+        <div class="title-wrapper">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>
+          </div>
+          <h3 class="h3">Education</h3>
+        </div>
+        <ol class="timeline-list">
+          <!-- TODO(linkedin): confirm school, degree and dates -->
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">University of Colorado Boulder</h4>
+            <span>M.S., Computer Science · 20XX — 2023</span>
+            <p class="timeline-text">Coursework in neural networks &amp; deep learning, data mining, data center scale computing, and computer graphics.</p>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">School Name</h4>
+            <span>B.A./B.S., Major · 20XX — 20XX</span>
+            <p class="timeline-text"></p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="skills">
+        <h3 class="h3">Skills</h3>
+        <!-- TODO(linkedin): adjust to your LinkedIn skills -->
+        <ul class="tag-list">
+          <li>Python</li><li>JavaScript / TypeScript</li><li>SQL</li><li>C</li><li>OpenGL</li>
+          <li>Deep Learning</li><li>Data Mining</li><li>NLP</li><li>Cloud / Docker</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+
+      <!-- Drop a resume.pdf into assets/ and uncomment to embed it:
+      <section class="resume-pdf">
+        <object data="assets/resume.pdf" type="application/pdf" width="100%" height="500">
+          <a href="assets/resume.pdf">Download my resume (PDF)</a>
+        </object>
+      </section>
+      -->
+    </article>
+
+    <!-- PROJECTS -->
+    <article class="projects" data-page="projects">
+      <header><h2 class="h2 article-title">Projects</h2></header>
+      <ul class="card-list">
+        <li class="card">
+          <a href="https://github.com/Sittch/DLT2" target="_blank" rel="noopener">
+            <div class="card-banner text-banner"><span>Dating Latin Texts</span></div>
+            <h3 class="h3 card-title">DLT2: Dating Latin Texts with Deep Learning</h3>
+            <p class="card-text">A model that suggests the most likely historical era for an undated Latin text, trained on a corpus split into eight eras of the language's development.</p>
+          </a>
+        </li>
+        <li class="card">
+          <a href="https://github.com/Sittch/GetLit" target="_blank" rel="noopener">
+            <div class="card-banner text-banner alt"><span>GetLit</span></div>
+            <h3 class="h3 card-title">GetLit</h3>
+            <p class="card-text">Ranks texts in a target language by how readable they'll be for a given learner, based on known vocabulary and the frequency of new words.</p>
+          </a>
+        </li>
+        <li class="card">
+          <a href="https://github.com/Sittch/archopenglo" target="_blank" rel="noopener">
+            <figure class="card-banner"><img src="assets/images/archipelago.jpg" alt="OpenGL archipelago scene" loading="lazy"></figure>
+            <h3 class="h3 card-title">Archipelago in OpenGL</h3>
+            <p class="card-text">An animated island scene with a waving, semi-transparent ocean, an underwater seaweed forest, dual skyboxes, a lighthouse light source and toggleable fog.</p>
+          </a>
+        </li>
+        <li class="card">
+          <a href="https://github.com/Sittch/Lorenz-Attractor" target="_blank" rel="noopener">
+            <figure class="card-banner"><img src="assets/images/lorenz.jpg" alt="Lorenz attractor visualization" loading="lazy"></figure>
+            <h3 class="h3 card-title">Lorenz Attractor</h3>
+            <p class="card-text">An interactive 3D visualization of the Lorenz system in C and OpenGL, with live controls for its parameters and the view.</p>
+          </a>
+        </li>
+        <li class="card">
+          <a href="https://github.com/Sittch/AnkiExtras" target="_blank" rel="noopener">
+            <div class="card-banner text-banner alt2"><span>AnkiExtras</span></div>
+            <h3 class="h3 card-title">AnkiExtras</h3>
+            <p class="card-text">Card styles, word lists and sentence banks for studying languages with Anki.</p>
+          </a>
+        </li>
+      </ul>
+    </article>
+
+    <!-- HOBBIES -->
+    <article class="hobbies" data-page="hobbies">
+      <header><h2 class="h2 article-title">Hobbies</h2></header>
+      <!-- TODO: swap in your own hobbies and photos -->
+      <ul class="card-list">
+        <li class="card">
+          <div class="card-banner text-banner"><span>Languages</span></div>
+          <h3 class="h3 card-title">Language learning</h3>
+          <p class="card-text">Latin, Russian, and whatever's next on the list.</p>
+        </li>
+        <li class="card">
+          <div class="card-banner text-banner alt"><span>Puzzles</span></div>
+          <h3 class="h3 card-title">Puzzles &amp; word games</h3>
+          <p class="card-text">Sudoku variants, word finders, and building my own puzzle games.</p>
+        </li>
+      </ul>
+    </article>
+
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <nav class="navbar">
+    <ul class="navbar-list">
+      <li><button class="navbar-link active" data-nav-link="about">About</button></li>
+      <li><button class="navbar-link" data-nav-link="resume">Resume</button></li>
+      <li><button class="navbar-link" data-nav-link="projects">Projects</button></li>
+      <li><button class="navbar-link" data-nav-link="hobbies">Hobbies</button></li>
+    </ul>
+  </nav>
+
+</main>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
