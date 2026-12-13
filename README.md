@@ -1,6 +1,6 @@
-# Sittch.github.io
+# portfolio
 
-Personal site, served by GitHub Pages at https://sittch.github.io/.
+Personal site, served by GitHub Pages at https://sittch.github.io/portfolio/.
 
 Plain HTML/CSS/JS with no build step. Layout loosely follows the vCard-style portfolio
 used at kimdaisyyr.github.io.
