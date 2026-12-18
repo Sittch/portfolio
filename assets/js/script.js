@@ -32,3 +32,6 @@ document.querySelectorAll('[data-email]').forEach(a => {
   a.href = 'mailto:' + addr;
   a.textContent = addr;
 });
+
+// Follow hash changes too (back/forward, or links like #projects on the same page).
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));

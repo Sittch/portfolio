@@ -1,14 +1,15 @@
-/* Personal site: vCard-style layout, mint/pearl palette. */
+/* Personal site: vCard-style layout, blue/sepia palette. */
 
 :root {
-  --white: #ffffff;
-  --pearl: #f6f9fc;
-  --onyx: #2b2b2c;
-  --mint: #c9e3d2;
-  --mint-deep: #8fbf9f;
-  --sage: #7f9a83;
-  --gray: #6f6f73;
-  --line: #e6ebe8;
+  /* palette keyed off the headshot: shirt blues, espresso backdrop, caramel hair */
+  --white: #fffdf9;        /* card: warm off-white */
+  --pearl: #f5efe6;        /* page: cream */
+  --onyx: #2a1f18;         /* text: espresso */
+  --blue: #d3e0ec;         /* light shirt blue: pills, icon boxes, service cards, nav */
+  --blue-deep: #6d8cab;    /* shadowed shirt blue: underlines, dots, hover */
+  --sepia: #9a6a43;        /* caramel: link and card-title hover */
+  --gray: #6e6158;         /* warm taupe body text */
+  --line: #e7ddcf;         /* hairlines */
 
   --shadow-1: 0 8px 24px rgba(0, 0, 0, 0.08);
   --shadow-2: 0 16px 40px rgba(0, 0, 0, 0.12);
@@ -47,7 +48,7 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 .article-title { position: relative; padding-bottom: 7px; margin-bottom: 15px; }
 .article-title::after {
   content: ""; position: absolute; left: 0; bottom: 0;
-  width: 30px; height: 3px; background: var(--mint-deep); border-radius: 3px;
+  width: 30px; height: 3px; background: var(--blue-deep); border-radius: 3px;
 }
 
 .separator { height: 1px; background: var(--line); margin: 16px 0; }
@@ -55,7 +56,7 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 .icon-box {
   width: 30px; height: 30px; flex-shrink: 0;
   display: grid; place-items: center;
-  background: var(--mint); color: var(--onyx);
+  background: var(--blue); color: var(--onyx);
   border-radius: 8px; font-size: 16px;
 }
 
@@ -69,25 +70,25 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 .sidebar.active { max-height: 420px; }
 
 .sidebar-info { position: relative; display: flex; align-items: center; gap: 15px; }
-.avatar-box { background: var(--mint); border-radius: 20px; overflow: hidden; }
+.avatar-box { background: var(--blue); border-radius: 20px; overflow: hidden; }
 .avatar-box img { width: 80px; height: 80px; object-fit: cover; }
 
 .name { font-size: var(--fs-2); font-weight: 500; letter-spacing: -0.25px; margin-bottom: 10px; }
 .title {
-  display: inline-block; background: var(--mint); color: var(--onyx);
+  display: inline-block; background: var(--blue); color: var(--onyx);
   font-size: var(--fs-6); font-weight: 400; padding: 3px 12px; border-radius: 8px;
 }
 
 .info-more-btn {
   position: absolute; top: -15px; right: -15px;
   padding: 10px; border-radius: 0 15px;
-  background: var(--mint); color: var(--onyx); font-size: 13px;
+  background: var(--blue); color: var(--onyx); font-size: 13px;
   box-shadow: var(--shadow-1); transition: var(--t);
 }
 .info-more-btn span { display: none; }
 .info-more-btn .chev { display: block; transition: transform var(--t); }
 .sidebar.active .info-more-btn .chev { transform: rotate(180deg); }
-.info-more-btn:hover, .info-more-btn:focus-visible { background: var(--mint-deep); color: var(--white); }
+.info-more-btn:hover, .info-more-btn:focus-visible { background: var(--blue-deep); color: var(--white); }
 
 .sidebar-info-more { opacity: 0; visibility: hidden; transition: 0.5s ease-in-out; }
 .sidebar.active .sidebar-info-more { opacity: 1; visibility: visible; }
@@ -100,7 +101,7 @@ main { margin: 15px 12px 90px; min-width: 259px; }
   color: var(--onyx); font-size: var(--fs-5);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block;
 }
-.contact-link:hover { color: var(--sage); }
+.contact-link:hover { color: var(--sepia); }
 
 .social-list { display: flex; justify-content: flex-start; gap: 15px; padding-left: 7px; }
 .social-link { color: var(--gray); font-size: 20px; transition: var(--t); }
@@ -109,7 +110,7 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 /* ---------- nav ---------- */
 .navbar {
   position: fixed; bottom: 0; left: 0; width: 100%; z-index: 5;
-  background: rgba(201, 227, 210, 0.78);
+  background: rgba(211, 224, 236, 0.82);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 12px 12px 0 0;
@@ -117,7 +118,7 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 }
 .navbar-list { display: flex; justify-content: center; align-items: center; padding: 0 6px; }
 .navbar-link { color: var(--gray); font-size: var(--fs-6); padding: 20px 7px; transition: color var(--t); }
-.navbar-link:hover, .navbar-link:focus-visible { color: var(--white); }
+.navbar-link:hover, .navbar-link:focus-visible { color: var(--onyx); }
 .navbar-link.active { color: var(--onyx); font-weight: 500; }
 
 /* ---------- pages ---------- */
@@ -132,7 +133,7 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .service-title { margin-bottom: 20px; }
 .service-list { display: grid; gap: 20px; }
 .service-item {
-  position: relative; background: var(--mint); padding: 20px;
+  position: relative; background: var(--blue); padding: 20px;
   border-radius: 14px; box-shadow: var(--shadow-1);
   display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
 }
@@ -151,17 +152,16 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .card:hover .card-banner img { transform: scale(1.08); }
 .text-banner {
   display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--mint), #e9f4ee 60%, var(--pearl));
+  background: linear-gradient(135deg, var(--blue), #e9eff4 55%, var(--pearl));
 }
-.text-banner.alt { background: linear-gradient(135deg, #dfe9f3, var(--mint)); }
-.text-banner.alt2 { background: linear-gradient(135deg, #f3ecdf, var(--mint)); }
+.text-banner.alt { background: linear-gradient(135deg, #eadbc6, #f3ebe0 55%, var(--blue)); }
 .text-banner span {
   font-size: 26px; font-weight: 600; color: var(--onyx); opacity: 0.75;
   letter-spacing: -0.5px; transition: transform var(--t);
 }
 .card:hover .text-banner span { transform: scale(1.08); }
 .card-title { margin-bottom: 7px; transition: color var(--t); }
-.card:hover .card-title { color: var(--sage); }
+.card:hover .card-title { color: var(--sepia); }
 .card-text { color: var(--gray); font-size: var(--fs-4); font-weight: 300; line-height: 1.6; }
 
 /* ---------- responsive ---------- */
@@ -218,4 +218,67 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
     linear-gradient(#8eb9ffbf, #8eb9ffbf),
     url("../images/towers-of-babble-bg.jpg") center 20% / cover no-repeat #e9eef5;
   background-blend-mode: screen, color, normal;
+}
+
+/* ---------- tablet: wider single column, 2-up project grid ---------- */
+@media (min-width: 768px) {
+  .sidebar, article { width: 700px; }
+  .card-list { grid-template-columns: 1fr 1fr; gap: 30px 24px; }
+  .card-banner { height: 170px; }
+  .card-title { font-size: 20px; }
+  .pub-list { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- desktop: sticky profile sidebar + content, tabs on top ---------- */
+@media (min-width: 1024px) {
+  main {
+    max-width: 1180px; margin: 60px auto; padding: 0 30px;
+    display: flex; align-items: flex-start; gap: 28px;
+  }
+
+  /* sidebar: always open, profile stacked vertically */
+  .sidebar {
+    position: sticky; top: 60px;
+    width: 340px; flex-shrink: 0; margin: 0;
+    max-height: none; padding: 40px 28px;
+  }
+  .sidebar.active { max-height: none; }
+  .sidebar-info { flex-direction: column; text-align: center; gap: 18px; }
+  .avatar-box img { width: 150px; height: 150px; }
+  .info-content .name { white-space: nowrap; }
+  .info-content .title { font-size: 11.5px; padding: 4px 10px; white-space: nowrap; }
+  .info-more-btn { display: none; }
+  .sidebar-info-more { opacity: 1; visibility: visible; }
+  .separator { margin: 28px 0; }
+  .icon-box { width: 40px; height: 40px; font-size: 16px; }
+  .contact-item { gap: 14px; }
+  .contact-info { max-width: calc(100% - 54px); }
+  .contact-info :is(.contact-link, address) { font-size: 13px; }
+  .social-list { justify-content: center; padding-left: 0; }
+
+  /* content column; tab bar sits in the card's top-right corner */
+  .main-content { position: relative; flex: 1; min-width: 0; }
+  article { width: auto; margin: 0; padding: 40px; min-height: calc(100vh - 120px); }
+  .navbar {
+    position: absolute; top: 0; left: auto; right: 0; bottom: auto;
+    width: max-content; padding: 0 20px;
+    border-radius: 0 20px; border: 1px solid var(--line); border-top: 0; border-right: 0;
+    background: var(--blue); box-shadow: none;
+    backdrop-filter: none; -webkit-backdrop-filter: none;
+  }
+  .navbar-list { gap: 30px; padding: 0 10px; }
+  .navbar-link { font-size: 15px; padding: 16px 6px; }
+  .navbar-link:hover, .navbar-link:focus-visible { color: var(--onyx); }
+
+  .about-text { max-width: 70ch; }
+
+  .card-banner { height: 200px; }
+  .card-title { font-size: 22px; }
+}
+
+/* wide desktop: three service cards side by side */
+@media (min-width: 1200px) {
+  .service-list { grid-template-columns: repeat(3, 1fr); }
+  .service-item { flex-direction: column; gap: 12px; padding: 24px; }
+  .service-icon-box { margin-top: 0; }
 }
