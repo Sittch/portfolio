@@ -249,3 +249,8 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 /* wide logo banners: show the whole image on a matching background */
 .card-banner.contain img { object-fit: contain; }
 .card-banner.cc { background: linear-gradient(90deg, #fcf4df, #f0e3ca); }
+
+/* company → role → dates */
+.timeline-role { color: var(--onyx); font-weight: 400; margin-bottom: 2px; }
+.timeline-role.sub { margin-top: 14px; }
+.timeline-item-title .tenure { color: var(--gray); font-weight: 300; }
