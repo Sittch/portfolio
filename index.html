@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mitchell Allen</title>
-  <meta name="description" content="Mitchell Allen: software, data, and languages.">
+  <meta name="description" content="Mitchell Allen: computational linguist, data analyst and editor.">
   <link rel="icon" href="assets/images/avatar.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,7 @@
       </figure>
       <div class="info-content">
         <h1 class="name" title="Mitchell Allen">Mitchell Allen</h1>
-        <!-- TODO(linkedin): current headline / job title -->
-        <p class="title">Software Engineer</p>
+        <p class="title">Computational Linguist · Data Analyst · Editor</p>
       </div>
       <button class="info-more-btn" data-sidebar-btn aria-expanded="false">
         <span>Contact</span>
@@ -40,8 +39,8 @@
           </div>
           <div class="contact-info">
             <p class="contact-title">Email</p>
-            <!-- TODO: public email address -->
-            <a href="mailto:you@example.com" class="contact-link">you@example.com</a>
+            <!-- Address is assembled by script.js so it isn't sitting in the HTML for scrapers. -->
+            <a class="contact-link" data-email="REMOVED" href="#">Email me</a>
           </div>
         </li>
         <li class="contact-item">
@@ -50,8 +49,7 @@
           </div>
           <div class="contact-info">
             <p class="contact-title">Location</p>
-            <!-- TODO(linkedin): location -->
-            <address>City, State</address>
+            <address>REMOVED</address>
           </div>
         </li>
       </ul>
@@ -78,40 +76,57 @@
     <article class="about active" data-page="about">
       <header><h2 class="h2 article-title">About Me</h2></header>
       <section class="about-text">
-        <!-- TODO(linkedin): replace with your LinkedIn "About" section -->
         <p>
-          I'm a software engineer with a background in computer science and a soft spot for
-          languages. I like building things where code meets people: data pipelines and analytics,
-          tools that help learners read in a new language, and the occasional OpenGL scene.
+          I'm a technologist specializing in computational linguistics and data analysis. I work
+          in Python, machine learning, SQL and large language models, and I currently lead data
+          quality work on model-training pipelines at Meta.
         </p>
         <p>
-          My graduate coursework covered deep learning, data mining, cloud data systems and
-          computer graphics, and a lot of my side projects come back to Latin, Russian and
-          other languages I'm studying.
+          I've also spent 10+ years editing for academics, doctors, authors and businesses of all
+          sizes. My background in foreign languages and area and culture studies comes from three
+          master's degrees, and many of my side projects come back to the languages I study.
         </p>
       </section>
 
       <section class="service">
-        <h3 class="h3 service-title">What I'm doing</h3>
+        <h3 class="h3 service-title">What I do</h3>
         <ul class="service-list">
-          <li class="service-item">
-            <div class="service-icon-box">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
-            </div>
-            <div class="service-content-box">
-              <h4 class="h4 service-item-title">Software &amp; Data</h4>
-              <p class="service-item-text">Building web apps, analytics and data tooling end to end.</p>
-            </div>
-          </li>
           <li class="service-item">
             <div class="service-icon-box">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 3-3 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg>
             </div>
             <div class="service-content-box">
-              <h4 class="h4 service-item-title">Language Tech</h4>
-              <p class="service-item-text">NLP and study tools for Latin, Russian and other target languages.</p>
+              <h4 class="h4 service-item-title">Computational Linguistics &amp; LLMs</h4>
+              <p class="service-item-text">Annotation design, LLM prompting and evaluation, and NLP tooling across many languages.</p>
             </div>
           </li>
+          <li class="service-item">
+            <div class="service-icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">Data Analysis</h4>
+              <p class="service-item-text">Data quality for ML pipelines, SQL dashboards and Python scripts for processing and analysis.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-icon-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">Editing &amp; Content</h4>
+              <p class="service-item-text">Ten-plus years of editing, writing and running content teams.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="skills">
+        <h3 class="h3">Languages</h3>
+        <ul class="tag-list">
+          <li>English</li><li>Arabic (MSA / Levantine)</li><li>Russian</li><li>Turkish</li>
+          <li>Latin</li><li>Koine Greek</li><li>Biblical Aramaic</li><li>Syriac</li>
+          <li>Kinyarwanda</li><li>Kirundi</li>
         </ul>
       </section>
     </article>
@@ -120,7 +135,6 @@
     <article class="resume" data-page="resume">
       <header><h2 class="h2 article-title">Resume</h2></header>
 
-      <!-- TODO(linkedin): fill in Experience from LinkedIn -->
       <section class="timeline">
         <div class="title-wrapper">
           <div class="icon-box">
@@ -130,14 +144,57 @@
         </div>
         <ol class="timeline-list">
           <li class="timeline-item">
-            <h4 class="h4 timeline-item-title">Job Title · Company</h4>
-            <span>20XX — Present</span>
-            <p class="timeline-text">One or two lines on what you did and the impact it had.</p>
+            <h4 class="h4 timeline-item-title">Lead Data Quality Analyst · Meta</h4>
+            <span>Mar 2024 — Present · via TEKsystems</span>
+            <ul class="timeline-points">
+              <li>Manage a team of analysts supporting data pipelines for Teen Accounts and Crisis Response products</li>
+              <li>Drove a 30% increase in data annotation quality for model training</li>
+              <li>Develop content moderation policies for human annotators and zero-shot LLM prompts</li>
+              <li>Build SQL-powered dashboards for internal and external reporting</li>
+            </ul>
           </li>
           <li class="timeline-item">
-            <h4 class="h4 timeline-item-title">Job Title · Company</h4>
-            <span>20XX — 20XX</span>
-            <p class="timeline-text">One or two lines on what you did and the impact it had.</p>
+            <h4 class="h4 timeline-item-title">Linguistic Data Specialist · QuillBot</h4>
+            <span>Mar 2022 — Sep 2025</span>
+            <ul class="timeline-points">
+              <li>Annotated linguistic datasets for machine learning</li>
+              <li>Consistently beat output expectations by 3x while topping quality standards</li>
+              <li>Fine-tuned model results, PII redaction and grammar explanations</li>
+              <li>Wrote Python scripts for internal data processing and analysis</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Content Specialist · Adit</h4>
+            <span>Jun 2019 — Present</span>
+            <ul class="timeline-points">
+              <li>QA tested websites for 1,000+ medical offices</li>
+              <li>Designed social posts, Google ads and SEO-optimized web content; maintain content for 500+ doctors</li>
+              <li>Interpreted patient calls in 20+ languages, from Arabic and Russian to Armenian, Tagalog and Haitian Creole</li>
+              <li>Consult on new departmental processes</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Content Director · Adit</h4>
+            <span>Aug 2018 — Jun 2019 · Houston, TX</span>
+            <ul class="timeline-points">
+              <li>Created and scaled workflows as the company grew 400%</li>
+              <li>Managed daily operations for a team of 20+ writers</li>
+              <li>Recruited, hired and trained new contributors</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Digital Archivist · VIV Solutions</h4>
+            <span>Jun 2017 — Aug 2017 · Richmond, TX</span>
+            <ul class="timeline-points">
+              <li>Managed and reorganized a 600GB database of 700,000 files, cutting its size by 15%</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Reading &amp; Writing Tutor · Study Dorm</h4>
+            <span>Jun 2016 — Aug 2016 · Stafford, TX</span>
+            <ul class="timeline-points">
+              <li>Taught reading and writing to K–9 students in classes of up to 10 and one-on-one</li>
+            </ul>
           </li>
         </ol>
       </section>
@@ -150,36 +207,45 @@
           <h3 class="h3">Education</h3>
         </div>
         <ol class="timeline-list">
-          <!-- TODO(linkedin): confirm school, degree and dates -->
           <li class="timeline-item">
             <h4 class="h4 timeline-item-title">University of Colorado Boulder</h4>
-            <span>M.S., Computer Science · 20XX — 2023</span>
-            <p class="timeline-text">Coursework in neural networks &amp; deep learning, data mining, data center scale computing, and computer graphics.</p>
+            <span>2021 — 2023</span>
+            <p class="timeline-text">MS, Computational Linguistics, Analytics, Search, and Informatics (CLASIC)</p>
           </li>
           <li class="timeline-item">
-            <h4 class="h4 timeline-item-title">School Name</h4>
-            <span>B.A./B.S., Major · 20XX — 20XX</span>
-            <p class="timeline-text"></p>
+            <h4 class="h4 timeline-item-title">Dallas International University</h4>
+            <span>2020 — 2021</span>
+            <p class="timeline-text">MA, Applied Linguistics</p>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Dallas Theological Seminary</h4>
+            <span>2018 — 2021</span>
+            <p class="timeline-text">MA, Biblical Exegesis &amp; Languages (MABEL)</p>
+          </li>
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">Baylor University</h4>
+            <span>2014 — 2018</span>
+            <p class="timeline-text">BA, Linguistics; Arabic &amp; Middle East Studies</p>
           </li>
         </ol>
       </section>
 
       <section class="skills">
         <h3 class="h3">Skills</h3>
-        <!-- TODO(linkedin): adjust to your LinkedIn skills -->
         <ul class="tag-list">
-          <li>Python</li><li>JavaScript / TypeScript</li><li>SQL</li><li>C</li><li>OpenGL</li>
-          <li>Deep Learning</li><li>Data Mining</li><li>NLP</li><li>Cloud / Docker</li><li>GitHub Actions</li>
+          <li>Data Analysis</li><li>Large Language Models</li><li>Project Management</li>
+          <li>Python</li><li>SQL</li><li>Machine Learning</li><li>Data Annotation</li>
+          <li>Content Moderation Policy</li><li>Editing</li>
         </ul>
       </section>
 
-      <!-- Drop a resume.pdf into assets/ and uncomment to embed it:
-      <section class="resume-pdf">
-        <object data="assets/resume.pdf" type="application/pdf" width="100%" height="500">
-          <a href="assets/resume.pdf">Download my resume (PDF)</a>
-        </object>
+      <section class="skills">
+        <h3 class="h3">Certifications</h3>
+        <ul class="tag-list">
+          <li>Machine Learning with TensorFlow</li><li>Python Development</li><li>OpenAI API: Agents</li>
+          <li>International Trade &amp; Finance</li><li>Bitcoin and Cryptocurrency Technologies</li>
+        </ul>
       </section>
-      -->
     </article>
 
     <!-- PROJECTS -->
@@ -224,20 +290,24 @@
       </ul>
     </article>
 
-    <!-- HOBBIES -->
-    <article class="hobbies" data-page="hobbies">
-      <header><h2 class="h2 article-title">Hobbies</h2></header>
-      <!-- TODO: swap in your own hobbies and photos -->
-      <ul class="card-list">
-        <li class="card">
-          <div class="card-banner text-banner"><span>Languages</span></div>
-          <h3 class="h3 card-title">Language learning</h3>
-          <p class="card-text">Latin, Russian, and whatever's next on the list.</p>
+    <!-- WRITING -->
+    <article class="writing" data-page="writing">
+      <header><h2 class="h2 article-title">Writing</h2></header>
+      <section class="about-text">
+        <p>Publications listed on my LinkedIn profile.</p>
+      </section>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3"/><path d="M20 4v14h-7"/></svg></div>
+          <h3 class="h4">Reflections on Psalms and Proverbs</h3>
         </li>
-        <li class="card">
-          <div class="card-banner text-banner alt"><span>Puzzles</span></div>
-          <h3 class="h3 card-title">Puzzles &amp; word games</h3>
-          <p class="card-text">Sudoku variants, word finders, and building my own puzzle games.</p>
+        <li class="pub-item">
+          <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3"/><path d="M20 4v14h-7"/></svg></div>
+          <h3 class="h4">Chief of Station</h3>
+        </li>
+        <li class="pub-item">
+          <div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3"/><path d="M20 4v14h-7"/></svg></div>
+          <h3 class="h4">The Nameless Height</h3>
         </li>
       </ul>
     </article>
@@ -250,7 +320,7 @@
       <li><button class="navbar-link active" data-nav-link="about">About</button></li>
       <li><button class="navbar-link" data-nav-link="resume">Resume</button></li>
       <li><button class="navbar-link" data-nav-link="projects">Projects</button></li>
-      <li><button class="navbar-link" data-nav-link="hobbies">Hobbies</button></li>
+      <li><button class="navbar-link" data-nav-link="writing">Writing</button></li>
     </ul>
   </nav>
 

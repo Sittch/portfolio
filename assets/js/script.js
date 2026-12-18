@@ -25,3 +25,10 @@ navLinks.forEach(link => link.addEventListener('click', () => {
 }));
 
 show(location.hash.slice(1));
+
+// Build the email link at runtime so the plain address isn't in the HTML source.
+document.querySelectorAll('[data-email]').forEach(a => {
+  const addr = a.dataset.email.replace('|', '@');
+  a.href = 'mailto:' + addr;
+  a.textContent = addr;
+});

@@ -230,3 +230,18 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
   .timeline-item:not(:last-child)::before { left: -40px; }
   .timeline-item::after { height: 8px; width: 8px; left: -43px; }
 }
+
+/* resume bullet points */
+.timeline-points { margin-top: 6px; color: var(--gray); font-weight: 300; line-height: 1.6; }
+.timeline-points li { position: relative; padding-left: 14px; }
+.timeline-points li::before { content: "–"; position: absolute; left: 0; color: var(--sage); }
+
+/* about: language tags sit below the service cards */
+.about .skills { margin-top: 30px; }
+
+/* writing */
+.pub-list { display: grid; gap: 16px; }
+.pub-item {
+  display: flex; align-items: center; gap: 16px;
+  padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--pearl);
+}
