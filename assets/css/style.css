@@ -159,14 +159,6 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
   border-radius: 50%; box-shadow: 0 0 0 4px var(--white);
 }
 
-/* skills */
-.skills .h3 { margin-bottom: 15px; }
-.tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
-.tag-list li {
-  background: var(--pearl); border: 1px solid var(--line);
-  font-size: var(--fs-5); padding: 5px 12px; border-radius: 999px; color: var(--onyx);
-}
-
 .resume-pdf object { border-radius: 12px; border: 1px solid var(--line); }
 
 /* cards */
@@ -236,8 +228,6 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .timeline-points li { position: relative; padding-left: 14px; }
 .timeline-points li::before { content: "–"; position: absolute; left: 0; color: var(--sage); }
 
-/* about: language tags sit below the service cards */
-.about .skills { margin-top: 30px; }
 
 /* writing */
 .pub-list { display: grid; gap: 16px; }
