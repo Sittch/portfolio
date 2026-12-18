@@ -254,3 +254,12 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .timeline-role { color: var(--onyx); font-weight: 400; margin-bottom: 2px; }
 .timeline-role.sub { margin-top: 14px; }
 .timeline-item-title .tenure { color: var(--gray); font-weight: 300; }
+
+/* Towers of Babble: the app's own background art and tint */
+.tob-banner {
+  background:
+    linear-gradient(#8eb9ff4d, #8eb9ff4d),
+    linear-gradient(#8eb9ffbf, #8eb9ffbf),
+    url("../images/towers-of-babble-bg.jpg") center 20% / cover no-repeat #e9eef5;
+  background-blend-mode: screen, color, normal;
+}
