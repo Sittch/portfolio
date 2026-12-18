@@ -237,3 +237,4 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
   .service-item { flex-direction: column; gap: 12px; padding: 24px; }
   .service-icon-box { margin-top: 0; }
 }
+.card-banner.jig { background: #070b17; }
