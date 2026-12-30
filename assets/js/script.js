@@ -5,6 +5,7 @@ const navLinks = document.querySelectorAll('[data-nav-link]');
 const pages = document.querySelectorAll('[data-page]');
 
 function show(name) {
+  if (name === 'writing') name = 'editing';   // the tab's old name, so old links still work
   if (![...pages].some(p => p.dataset.page === name)) name = 'about';
   pages.forEach(p => p.classList.toggle('active', p.dataset.page === name));
   navLinks.forEach(l => l.classList.toggle('active', l.dataset.navLink === name));

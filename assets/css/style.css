@@ -155,12 +155,10 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 }
 
 
-/* writing */
-.pub-list { display: grid; gap: 16px; }
-.pub-item {
-  display: flex; align-items: center; gap: 16px;
-  padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--raised);
-}
+/* book covers: show the whole cover, not a crop */
+.card-banner.book { height: 300px; background: var(--raised); display: grid; place-items: center; }
+.card-banner.book img { width: auto; height: 256px; border-radius: 4px; box-shadow: 0 10px 26px rgb(0 0 0 / .55); }
+.card-byline { color: var(--sepia); font-size: var(--fs-5); margin-bottom: 6px; }
 
 /* wide logo banners: show the whole image on a matching background */
 .card-banner.contain img { object-fit: contain; }
@@ -177,9 +175,8 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 @media (min-width: 768px) {
   .sidebar, article { width: 700px; }
   .card-list { grid-template-columns: 1fr 1fr; gap: 30px 24px; }
-  .card-banner { height: 170px; }
+  .card-banner:not(.book) { height: 170px; }
   .card-title { font-size: 20px; }
-  .pub-list { grid-template-columns: 1fr 1fr; }
 }
 
 /* ---------- desktop: sticky profile sidebar + content, tabs on top ---------- */
@@ -218,7 +215,7 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 
   .about-text { max-width: 70ch; }
 
-  .card-banner { height: 200px; }
+  .card-banner:not(.book) { height: 200px; }
   .card-title { font-size: 22px; }
 }
 
