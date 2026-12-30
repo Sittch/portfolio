@@ -8,7 +8,7 @@
   --raised: #27232d;       /* list items on cards */
   --text: #f3eff5;         /* headings: off-white */
   --muted: #bab2c0;        /* body text */
-  --indigo: #2a2a45;       /* pills, icon boxes, service cards, nav */
+  --indigo: #2a2a45;       /* pills, icon boxes, nav */
   --sky: #7fb4ec;          /* icons */
   --coral: #f08c7a;        /* hover, focus, and bylines */
   --line: #383240;         /* hairlines */
@@ -124,18 +124,9 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .avatar { width: 120px; height: 120px; object-fit: cover; border-radius: 30px; margin: 0 auto 18px; }
 .about-text { color: var(--muted); font-size: var(--fs-4); font-weight: 300; line-height: 1.7; }
 .about-text p { margin-bottom: 15px; }
+.about-links a { color: var(--sky); font-weight: 400; text-decoration: underline; text-underline-offset: 3px; transition: color var(--t); }
+.about-links a:hover { color: var(--coral); }
 
-.service { margin-bottom: 10px; }
-.service-title { margin-bottom: 20px; }
-.service-list { display: grid; gap: 20px; }
-.service-item {
-  position: relative; background: var(--indigo); padding: 20px;
-  border-radius: 14px; box-shadow: var(--shadow-1);
-  display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
-}
-.service-icon-box { font-size: 34px; color: var(--sky); }
-.service-item-title { margin-bottom: 7px; }
-.service-item-text { color: var(--text); font-size: var(--fs-4); font-weight: 300; line-height: 1.6; }
 
 /* cards */
 .card-list { display: grid; gap: 30px; margin-bottom: 10px; }
@@ -199,20 +190,15 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
   .tiles { grid-template-columns: repeat(3, 1fr); gap: 22px 18px; }
   .tiles.books { grid-template-columns: repeat(4, 1fr); }
 
-  .service-item { flex-direction: row; align-items: flex-start; text-align: left; gap: 18px; padding: 30px; }
-  .service-icon-box { margin-top: 5px; }
 }
 
-/* tablet and up: two project cards per row, three service cards per row */
+/* tablet and up: two project cards per row */
 @media (min-width: 768px) {
   article { padding: 40px; }
   .card-list { grid-template-columns: 1fr 1fr; gap: 34px 26px; }
   .card-banner:not(.book) { height: auto; aspect-ratio: 7 / 4; }
   .card-title { font-size: 21px; }
   .about-text { max-width: 75ch; }
-  .service-list { grid-template-columns: repeat(3, 1fr); }
-  .service-item { flex-direction: column; gap: 12px; padding: 24px; }
-  .service-icon-box { margin-top: 0; }
 }
 
 .card-banner.jig { background: #070b17; }
