@@ -7,7 +7,7 @@ used at kimdaisyyr.github.io.
 
 - `index.html`: all content (from the LinkedIn profile export).
 - `assets/css/style.css`: styles. Colors are CSS variables at the top.
-- `assets/js/script.js`: contact panel toggle and tab switching (tabs work as `#about`, `#projects`, `#editing`).
+- `assets/js/script.js`: page switching (`#home`, `#about`, `#projects`, `#editing`) and the header animation that folds the name into the logo on scroll.
 - `assets/images/`: avatar and project images.
 
 Preview locally: `python3 -m http.server` and open http://localhost:8000.

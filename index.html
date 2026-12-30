@@ -14,59 +14,174 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<!-- ============ HEADER (stays at the top; the name folds into the logo on scroll) ============ -->
+<header class="site-header" id="site-header">
+  <div class="bar">
+    <a href="#home" class="logo" aria-label="Home"><svg viewBox="28 28 344 344" width="44" height="44" aria-hidden="true"><path d="M134.3,196.0 L200.0,350.0 L265.7,196.0" fill="none" stroke="#7fb4ec" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/><path d="M134.3,196.0 L200.0,50.0 L265.7,196.0" fill="none" stroke="#f08c7a" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/><path d="M66.0,350.0 L134.3,196.0" fill="none" stroke="#b58ce0" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/><path d="M265.7,196.0 L334.0,350.0" fill="none" stroke="#b58ce0" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
+    <h1 class="name"><a href="#home" aria-label="Mitchell Allen, home"><span class="big">M</span><span class="rest">itchell</span> <span class="big">A</span><span class="rest">llen</span></a></h1>
+    <nav class="navbar" aria-label="Pages">
+      <a class="navbar-link" href="#about" data-nav-link="about">About</a>
+      <a class="navbar-link" href="#projects" data-nav-link="projects">Projects</a>
+      <a class="navbar-link" href="#editing" data-nav-link="editing">Editing</a>
+    </nav>
+    <ul class="social-list">
+      <li>
+        <a href="https://github.com/Sittch" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/mitchell-w-allen/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>
+        </a>
+      </li>
+    </ul>
+    <svg class="flight" aria-hidden="true">
+      <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="0" x2="0"><stop stop-color="#b58ce0"/><stop offset="1" stop-color="#b58ce0" stop-opacity="0"/></linearGradient>
+      <path/><path/><path/><path stroke="url(#sweep)"/><path stroke="url(#sweep)"/>
+    </svg>
+  </div>
+</header>
 <main>
 
-  <!-- ============ PROFILE CARD ============ -->
-  <aside class="sidebar">
-    <div class="sidebar-info">
-      <figure class="avatar-box">
-        <img src="assets/images/avatar.jpg" alt="Mitchell Allen" width="80">
-      </figure>
-      <div class="info-content">
-        <h1 class="name" title="Mitchell Allen">Mitchell Allen</h1>
-        <p class="title">Computational Linguist · Data Analyst · Editor</p>
-        <ul class="social-list">
+    <!-- HOME: a short version of the other three pages -->
+    <article class="home" data-page="home">
+      <section class="peek">
+        <h2 class="peek-title"><a href="#about">About <span aria-hidden="true">→</span></a></h2>
+        <p class="peek-text">
+          Working at the intersection of data analysis, content policy, and operations
+          at Meta, I turn large-scale human feedback into risk signals that help keep
+          teen experiences on Instagram and Facebook age-appropriate. What drives me is
+          simple: every risk caught earlier is a better experience for millions of
+          teens.
+        </p>
+        <p class="peek-text">
+          My background is in linguistics. I hold three master's degrees, all stemming
+          from an interest in how people communicate across languages, across cultures,
+          and even with AI models. Outside Meta, I've put that training to use in 10+
+          years of professional editing, as well as in the puzzles, word games, and
+          language-learning tools I build for fun.
+        </p>
+      </section>
+
+      <section class="peek">
+        <h2 class="peek-title"><a href="#projects">Projects <span aria-hidden="true">→</span></a></h2>
+        <ul class="tiles">
           <li>
-            <a href="https://github.com/Sittch" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+            <a href="https://castawaycross.com/" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img contain cc"><img src="assets/images/castaway-cross.png" alt="" loading="lazy"></figure>
+              <span class="tile-title">Castaway Cross</span>
             </a>
           </li>
           <li>
-            <a href="https://www.linkedin.com/in/mitchell-w-allen/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>
+            <a href="https://sittch.github.io/TowersOfBabbleWordFinder/" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img "><img src="assets/images/towers-of-babble.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">Towers of Babble Word Finder</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://sittch.itch.io/jigdoku" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img contain jig"><img src="assets/images/jigdoku.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">Jigdoku</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://sittch.github.io/codenames-cpu/" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img deco"><img src="assets/images/codenames.jpg?v=4" alt="" loading="lazy"></figure>
+              <span class="tile-title">Codenames</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Sittch/DLT2" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img "><img src="assets/images/dlt2.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">DLT2</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Sittch/GetLit" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img "><img src="assets/images/getlit.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">GetLit</span>
             </a>
           </li>
         </ul>
-      </div>
-    </div>
-  </aside>
+      </section>
 
-  <!-- ============ CONTENT ============ -->
-  <div class="main-content">
-
-    <!-- ============ NAV ============ -->
-    <nav class="navbar">
-      <ul class="navbar-list">
-        <li><button class="navbar-link active" data-nav-link="about">About</button></li>
-        <li><button class="navbar-link" data-nav-link="projects">Projects</button></li>
-        <li><button class="navbar-link" data-nav-link="editing">Editing</button></li>
-      </ul>
-    </nav>
+      <section class="peek">
+        <h2 class="peek-title"><a href="#editing">Editing <span aria-hidden="true">→</span></a></h2>
+        <ul class="tiles books">
+          <li>
+            <a href="https://www.amazon.com/dp/B08DF2RQFL" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img book"><img src="assets/images/book-chief-of-station.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">Chief of Station</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.amazon.com/dp/B09WTL6GBX" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img book"><img src="assets/images/book-nameless-height.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">The Nameless Height</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.barnesandnoble.com/w/dads-reflections-on-psalms-and-proverbs-mike-greene/1142359695" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img book"><img src="assets/images/book-dads-reflections.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">Dad's Reflections on Psalms and Proverbs</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.amazon.com/Back-Trail-Merle-K-Shumway/dp/B0HRSVSKL7/" target="_blank" rel="noopener" class="tile">
+              <figure class="tile-img book"><img src="assets/images/book-back-trail.jpg" alt="" loading="lazy"></figure>
+              <span class="tile-title">Back Trail</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </article>
 
     <!-- ABOUT -->
-    <article class="about active" data-page="about">
+    <article class="about" data-page="about">
       <header><h2 class="h2 article-title">About Me</h2></header>
-      <section class="about-text">
-        <p>
-          I'm a technologist specializing in computational linguistics and data analysis. I work
-          in Python, machine learning, SQL, and large language models, and I currently lead data
-          quality work on model-training pipelines at Meta.
-        </p>
-        <p>
-          I've also spent 10+ years editing for academics, doctors, authors, and businesses of all
-          sizes. My background in foreign languages and area and culture studies comes from three
-          master's degrees, and many of my side projects come back to the languages I study.
-        </p>
+      <section class="about-intro">
+        <img class="avatar" src="assets/images/avatar.jpg" alt="Mitchell Allen" width="150" height="150">
+        <div class="about-text">
+          <p>
+            Keeping teen experiences on Instagram and Facebook age-appropriate starts
+            with knowing where the risks are. Working at the intersection of data
+            analysis, content policy, and operations at Meta, I turn large-scale human
+            feedback into transparent, quantifiable risk signals that policy, product,
+            and data science teams can act on. That means designing investigation
+            methods, building the reporting behind them, and using AI agents and
+            LLM-assisted pipelines to speed up analysis so risks get caught sooner.
+          </p>
+          <p>
+            Much of that feedback comes from parents. Meta has invited parents worldwide
+            to rate real content and share whether it's appropriate for teens, and those
+            ratings now number in the millions. On their own, ratings are just data
+            points. My role is to interpret them and surface early warnings. I build and
+            run repeatable protocols that show where policies or enforcement may need to
+            evolve, surfacing emerging trends before they spread. When the numbers
+            shift, I dig in to separate real changes in content from measurement noise,
+            so decision-makers are responding to genuine risk rather than false alarms.
+          </p>
+          <p>
+            I came to this work through data quality. I spent my first years at Meta
+            leading policy calibration, label adjudication, and training for
+            content-labeling teams, and that background shapes how I work today. I stay
+            skeptical of a single number, state confidence and limitations plainly, and
+            make every finding traceable to its source. In a space that draws scrutiny
+            from parents, experts, and regulators, that rigor is what makes the work
+            trustworthy. What drives me is simple: every risk caught earlier is a better
+            experience for millions of teens.
+          </p>
+          <p>
+            Underneath all of it is an interest in how people communicate. I hold three
+            master's degrees, with a background in linguistics and area and culture
+            studies. That training taught me to read closely, weigh context, and notice
+            what gets lost between languages, between cultures, and even between people
+            and AI models. Outside Meta, I've put it to use in 10+ years of editing for
+            academics, doctors, authors, and businesses, and in the puzzles, word games,
+            and language-learning tools I build for fun.
+          </p>
+        </div>
       </section>
 
       <section class="service">
@@ -192,9 +307,6 @@
         </li>
       </ul>
     </article>
-
-  </div>
-
 
 </main>
 <script src="assets/js/script.js"></script>
