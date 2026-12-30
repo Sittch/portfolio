@@ -1,17 +1,17 @@
-/* Personal site: vCard-style layout, dark blue/sepia palette. */
+/* Personal site: vCard-style layout, dark palette matched to the logo. */
 
 :root {
   color-scheme: dark;
-  /* palette keyed off the headshot: shirt blues, espresso backdrop, caramel hair */
-  --page: #14110f;         /* page: near-black espresso */
-  --card: #1e1a17;         /* cards */
-  --raised: #282320;       /* list items on cards */
-  --text: #f3ece3;         /* headings: warm off-white */
-  --muted: #bdb1a6;        /* body text */
-  --blue: #26333f;         /* deep shirt blue: pills, icon boxes, service cards, nav */
-  --blue-deep: #7fa6cb;    /* light shirt blue: underlines, icons */
-  --sepia: #e2ab7c;        /* caramel: hover and focus */
-  --line: #3a322c;         /* hairlines */
+  /* palette matched to the logo: coral, plum, and sky blue on charcoal */
+  --page: #131116;         /* page: near-black plum */
+  --card: #1c1920;         /* cards */
+  --raised: #27232d;       /* list items on cards */
+  --text: #f3eff5;         /* headings: off-white */
+  --muted: #bab2c0;        /* body text */
+  --indigo: #2a2a45;       /* pills, icon boxes, service cards, nav */
+  --sky: #7fb4ec;          /* icons */
+  --coral: #f08c7a;        /* hover, focus, and bylines */
+  --line: #383240;         /* hairlines */
 
   --shadow-1: 0 8px 24px rgba(0, 0, 0, 0.35);
   --shadow-2: 0 16px 40px rgba(0, 0, 0, 0.5);
@@ -24,7 +24,7 @@
 a { text-decoration: none; color: inherit; }
 li { list-style: none; }
 img { display: block; max-width: 100%; }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--sepia); outline-offset: 4px; border-radius: 6px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; border-radius: 6px; }
 button { font: inherit; background: none; border: none; cursor: pointer; color: inherit; }
 address { font-style: normal; }
 html { font-family: "Poppins", sans-serif; }
@@ -51,14 +51,14 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 .article-title { position: relative; padding-bottom: 7px; margin-bottom: 15px; }
 .article-title::after {
   content: ""; position: absolute; left: 0; bottom: 0;
-  width: 30px; height: 3px; background: var(--blue-deep); border-radius: 3px;
+  width: 30px; height: 3px; background: var(--sky); border-radius: 3px;
 }
 
 
 .icon-box {
   width: 30px; height: 30px; flex-shrink: 0;
   display: grid; place-items: center;
-  background: var(--blue); color: var(--blue-deep);
+  background: var(--indigo); color: var(--sky);
   border-radius: 8px; font-size: 16px;
 }
 
@@ -66,12 +66,12 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 .sidebar { margin-bottom: 15px; }
 
 .sidebar-info { position: relative; display: flex; align-items: center; gap: 15px; }
-.avatar-box { background: var(--blue); border-radius: 20px; overflow: hidden; }
+.avatar-box { background: var(--indigo); border-radius: 20px; overflow: hidden; }
 .avatar-box img { width: 80px; height: 80px; object-fit: cover; }
 
 .name { font-size: var(--fs-2); font-weight: 500; letter-spacing: -0.25px; margin-bottom: 10px; }
 .title {
-  display: inline-block; background: var(--blue); color: var(--text);
+  display: inline-block; background: var(--indigo); color: var(--text);
   font-size: var(--fs-6); font-weight: 400; padding: 3px 12px; border-radius: 8px;
 }
 
@@ -82,7 +82,7 @@ main { margin: 15px 12px 90px; min-width: 259px; }
 /* ---------- nav ---------- */
 .navbar {
   position: fixed; bottom: 0; left: 0; width: 100%; z-index: 5;
-  background: rgba(38, 51, 63, 0.86);
+  background: rgba(42, 42, 69, 0.86);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 12px 12px 0 0;
@@ -105,11 +105,11 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .service-title { margin-bottom: 20px; }
 .service-list { display: grid; gap: 20px; }
 .service-item {
-  position: relative; background: var(--blue); padding: 20px;
+  position: relative; background: var(--indigo); padding: 20px;
   border-radius: 14px; box-shadow: var(--shadow-1);
   display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
 }
-.service-icon-box { font-size: 34px; color: var(--blue-deep); }
+.service-icon-box { font-size: 34px; color: var(--sky); }
 .service-item-title { margin-bottom: 7px; }
 .service-item-text { color: var(--text); font-size: var(--fs-4); font-weight: 300; line-height: 1.6; }
 
@@ -123,7 +123,7 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 .card-banner img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--t); }
 .card > a:hover .card-banner img { transform: scale(1.08); }
 .card-title { margin-bottom: 7px; transition: color var(--t); }
-.card > a:hover .card-title { color: var(--sepia); }
+.card > a:hover .card-title { color: var(--coral); }
 .card-text { color: var(--muted); font-size: var(--fs-4); font-weight: 300; line-height: 1.6; }
 
 /* ---------- responsive ---------- */
@@ -158,7 +158,7 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
 /* book covers: show the whole cover, not a crop */
 .card-banner.book { height: 300px; background: var(--raised); display: grid; place-items: center; }
 .card-banner.book img { width: auto; height: 256px; border-radius: 4px; box-shadow: 0 10px 26px rgb(0 0 0 / .55); }
-.card-byline { color: var(--sepia); font-size: var(--fs-5); margin-bottom: 6px; }
+.card-byline { color: var(--coral); font-size: var(--fs-5); margin-bottom: 6px; }
 
 /* wide logo banners: show the whole image on a matching background */
 .card-banner.contain img { object-fit: contain; }
@@ -206,7 +206,7 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
     position: absolute; top: 0; left: auto; right: 0; bottom: auto;
     width: max-content; padding: 0 20px;
     border-radius: 0 20px; border: 1px solid var(--line); border-top: 0; border-right: 0;
-    background: var(--blue); box-shadow: none;
+    background: var(--indigo); box-shadow: none;
     backdrop-filter: none; -webkit-backdrop-filter: none;
   }
   .navbar-list { gap: 30px; padding: 0 10px; }
@@ -226,3 +226,6 @@ article.active { display: block; animation: fade 0.5s ease backwards; }
   .service-icon-box { margin-top: 0; }
 }
 .card-banner.jig { background: #070b17; }
+
+/* the heading underline carries the logo colours */
+.article-title::after { background: linear-gradient(90deg, #f08c7a, #b58ce0, #7fb4ec); }
