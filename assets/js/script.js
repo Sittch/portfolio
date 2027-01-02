@@ -189,7 +189,11 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
   const size = () => { range = rootPx('--head') - rootPx('--head-small'); };
   size();
   addEventListener('scroll', update, { passive: true });
+  // Phones also fire resize when the address bar slides away mid-scroll. Only a new width moves the header.
+  let width = innerWidth;
   addEventListener('resize', () => {
+    if (innerWidth === width) return;
+    width = innerWidth;
     size();
     if (mode === 'flying' || mode === 'folded') { mode = 'folded'; fold = 1; drawStill(); }
     update();
