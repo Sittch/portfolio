@@ -24,7 +24,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
 
 /* ---------- header ----------
    Scrolling down: the name slides over and its initials become the logo (a short timed animation).
-   Scrolling back to the top: the name simply scrolls in from above while the logo and icons grow. */
+   Scrolling back to the top: the name simply scrolls in from above while the logo and icons grow.
+   With reduced motion on, scrolling down is the same thing in reverse: the name scrolls out with the page. */
 (() => {
   const DURATION = 1000;
   const header = document.getElementById('site-header');
@@ -158,9 +159,10 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
   }
 
   function choose() {                         // what the current scroll position calls for
-    if (mode === 'open' && scrollY > range + 12) {
-      if (calm.matches) mode = 'linked';
-      else { mode = 'flying'; t = 0; measure(); }
+    if (mode === 'open' && calm.matches) {
+      if (scrollY > 0) mode = 'linked';
+    } else if (mode === 'open' && scrollY > range + 12) {
+      mode = 'flying'; t = 0; measure();
     } else if (mode === 'folded' && scrollY < range) mode = 'linked';
   }
 
@@ -199,4 +201,5 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
     update();
   });
   if (scrollY > range) { mode = 'folded'; fold = 1; drawStill(); }      // reloaded part-way down
+  else update();
 })();
